@@ -1,0 +1,368 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+}
+body{
+    width: 100%;
+}
+.header{
+    height: 80px;
+    width: 100%;
+    background-color:#000000;
+    display: flex;
+
+}
+.logo{
+    font-size: 32px;
+    color: #ffffff;
+    margin: 9px 150px;
+}
+.navig{
+    margin-top: 27px;
+    margin-left: 650px;
+    font-size: 20px;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+.linkovi{
+    margin:25px
+}
+
+#pocetni{
+    position: relative;
+}
+
+#slogan{
+    position: absolute;
+    top: 300px;
+    left: 150px;
+    color: #ffffff;
+    width: 800px;
+}
+#podslog{
+    margin-top: 25px;
+    margin-bottom: 25px;
+    font-size: 30px;
+
+}
+h1{
+    font-size: 80px;
+    
+}
+
+#pocetnasl{
+width: 100%;
+}
+
+.dugme{
+font-size: 25px;
+padding-top: 25px;
+width: 200px;
+height: 80px;
+text-align: center;
+background-color:#1E88E5;
+box-sizing: border-box;
+border-radius: 10px;
+}
+.cleaner{
+    clear: both;
+}
+#iskustvo{
+   
+    display: flex;
+    justify-content: center;
+    margin: 80px 0;
+}
+#islika{
+    border-radius: 20px;
+}
+.isk{
+    width: 680px;
+}
+#usluga{
+    font-size: 55px;
+    margin-bottom: 10px;
+    margin-top: 120px;
+}
+hr{
+    width: 80px;
+    height: 10px;
+    background-color: #1E88E5;
+    border: none;
+    border-radius: 2px;
+}
+#odabir{
+    font-size: 25px;
+    margin: 50px 0;
+}
+#pogodnosti{
+    width: 100%;
+    height: 300px;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.pogod{
+    margin-top: 90px;
+    width: 20%;
+    color: #ffffff;
+}
+h3{
+    font-size: 30px;
+    margin-top: 20px;
+    font-weight: 800;
+}
+#karakteristike{
+    display: flex;
+    justify-content: center;
+}
+.karakt{
+    margin :0 3%;
+}
+.check{
+    font-size: 35px;
+    margin-top: 90px;
+    font-weight: 800;
+}
+#zaposleni{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+
+}
+.zap{
+    margin: 0 1%;
+}
+#tim{
+    text-align: center;
+    width: 100%;
+    background-color: #000000;
+    height: 900px;
+    color: #ffffff;
+}
+#zaposlenih{
+    font-size: 50px;
+    padding-top: 100px;
+    font-weight: 800;
+   
+}
+.radnik{
+    border-radius: 20px;
+}
+#porse{
+    margin:50px 0;
+    border-radius: 20px;
+}
+.sredinahr{
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+#sponzori{
+    text-align: center;
+    padding:100px;
+    font-size: 40px;
+}
+#partneri{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+#flota{
+    position: relative;
+}
+#broj{
+    text-align: center;
+    top: 250px;
+    left: 275px;
+    position: absolute;
+    font-size: 70px;
+    font-weight: 800;
+    color: #ffffff;
+}
+#dugmep{
+    font-size: 25px;
+    padding-top: 25px;
+    width: 200px;
+    height: 80px;
+    text-align: center;
+    background-color:#1E88E5;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin: 160px auto;
+}
+#flotasl{
+    width: 100%;
+}
+.footer{
+    background-color: #000000;
+    width: 100%;
+    height: 150px;
+}
+.footer{
+    text-align: center;
+    color: #ffffff;
+    font-size: 20px;
+    padding-top: 15px;
+}
+.fut{
+    padding-top: 20px;
+    font-size: 25px;
+}
+
+#paketi{
+    position: relative;
+}
+#paketnaslov{
+    position: absolute;
+    color: #ffffff;
+    left: 840px;
+    top: 60px;
+}
+#paketisl{
+    width: 100%;
+}
+.odab{
+    display: flex;
+    justify-content: center;
+}
+.odabirsl{
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+.desni{
+    color: #ffffff;
+    height: 427px;
+    width: 640px;
+    background-color: #000000;
+    text-align: center;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+.odabirnas{
+    font-size: 55px;
+}
+#kontakti{
+    display: flex;
+    justify-content: center;
+    margin: 60px;
+}
+.contact-form {
+    padding-top: 50px;
+    padding-left: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 40px;
+  }
+  .contact-form .title h2 {
+    font-weight: 900;
+    color: #000;
+    font-size: 40px;
+    margin-bottom: 5px;
+  }
+  
+  
+  .contact-inputs {
+    border: 2px #000000;
+    border-style: solid;
+    width: 450px;
+    height: 50px;
+    outline: none;
+    padding: 0 25px;
+    font-weight: 500;
+    color: #000;
+    border-radius: 5px;
+  }
+  
+  .area {
+    border-radius: 0;
+    padding-top: 10px;
+    width: 450px;
+    height: 100px;
+    box-sizing: border-box;
+    resize: none;
+  }
+  .form-btn {
+    padding: 15px 45px;
+    font-size: 18px;
+    background-color: #1E88E5;
+    border: 3px solid #1E88E5;
+    border-radius: 10px;
+    transition: 0.6s;
+    font-weight: 900;
+    color: #ffffff;
+  }
+  #glgal{
+    text-align: center;
+    font-weight: 800;
+  }
+  .gal1{
+    margin: 20px auto;
+    width: 1400px;
+  }
+  .velika{
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    border-radius: 20px;
+  }
+  .gal2{
+    display: flex;
+    justify-content: center;
+  }
+  .galrd{
+    margin: 0 12px;
+
+  }
+  .kola{
+    margin: 0 57px;
+    margin-top: 20px;
+
+  }
+  .kolasl{
+    border-radius: 20px;
+  }
+  .kolalog{
+    width: 380px;
+  }
+  .slikalog{
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+  .kolak{
+    margin: 20px 57px;
+
+  }
+  #autorm{
+    text-align: center;
+  }
+  #autorsl{
+    width:500px ;
+    height: 700px;
+  }
+  #opis{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  .student{
+    width: 500px;
+    margin: 40px 50px;
+    text-align: left;
+  }
+  #ime{
+    font-size: 40px;
+    margin-top: 250px;
+  }
+  .linkovi-plavi{
+    margin:25px;
+    color: #1E88E5;
+  }
